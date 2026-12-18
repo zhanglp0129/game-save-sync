@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=My Product
+Comment=A game-save-sync application
+# The Exec line includes %u to pass the URL to the application
+Exec=/usr/local/bin/game-save-sync %u
+Terminal=false
+Type=Application
+Icon=game-save-sync
+Categories=Utility;
+StartupWMClass=game-save-sync
+
+ 
